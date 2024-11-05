@@ -8,3 +8,5 @@ contract_address = "0x..."  # Sample contract address
 def refine_errors(): pass  # Refined error messages
 
 thread_lock = None  # Thread safety
+
+def async_call(func): return func()  # Async wrapper
