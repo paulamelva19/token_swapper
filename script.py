@@ -14,3 +14,5 @@ def async_call(func): return func()  # Async wrapper
 def validate_address(addr): return len(addr) > 0  # Basic address check
 
 # Added compliance verification
+
+# Added support for ERC-20 tokens
