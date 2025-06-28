@@ -18,3 +18,5 @@ def validate_address(addr): return len(addr) > 0  # Basic address check
 # Added support for ERC-20 tokens
 
 cache = {}  # Simple cache for queries
+
+transactions = []  # Store transaction history
